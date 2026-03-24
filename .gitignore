@@ -2,6 +2,9 @@
 data/
 gpu.sh
 
+.DS_Store
+ig3d_code.zip
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
